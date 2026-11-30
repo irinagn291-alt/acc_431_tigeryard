@@ -1,0 +1,17 @@
+{
+  "prompt": "gf/delivery/store_art_prompt.py:BRIEF",
+  "renderer": "gf.delivery.campaign_v2.poster",
+  "device_angle": 0,
+  "device_count": 1,
+  "background": "/Users/belzephyrus/Documents/gambling_factory/.artifacts/powderyard-factory-art/plate.png",
+  "creative_background": "/Users/belzephyrus/Documents/gambling_factory/.artifacts/powderyard-factory-art/wide.png",
+  "captions": {
+    "alpine-outpost": "Begin your crossing",
+    "daily-crossing": "Read the ice",
+    "lantern-gate": "Unlock the gate",
+    "trail-atlas": "Explore eighteen trails",
+    "far-shore": "Reach the shore",
+    "crossing-records": "Track your crossings",
+    "field-awards": "Earn field awards"
+  }
+}

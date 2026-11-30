@@ -1,0 +1,65 @@
+{
+  "alpine-outpost": {
+    "headline": "Begin your crossing",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "daily-crossing": {
+    "headline": "Read the ice",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "lantern-gate": {
+    "headline": "Unlock the gate",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "trail-atlas": {
+    "headline": "Explore eighteen trails",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "far-shore": {
+    "headline": "Reach the shore",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "crossing-records": {
+    "headline": "Track your crossings",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "field-awards": {
+    "headline": "Earn field awards",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  }
+}

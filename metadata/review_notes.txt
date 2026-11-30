@@ -1,0 +1,5 @@
+TigerYard is an offline puzzle game. No account or purchase is required. From the main menu choose Start crossing. Use the home button to return to the menu and Continue crossing to resume. Tap pale snow in the next row or jump two rows straight ahead in the same lane. Cross all 12 rows to see your score and the course par.
+
+Choose Explore 18 trails from the main menu to open the trail atlas. The 18 routes are available immediately. In Downwind, stand on an arrow and follow it on the next move. In First light, collect the lantern before entering the gate. Collect every feather before landing on the nest. Undo, switch trails, or relaunch to check saved progress.
+
+Awards on the main menu shows progress toward ten achievements. Finish a trail to earn Homeward. Controls contains the sound and haptic preferences.

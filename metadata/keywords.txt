@@ -1,0 +1,1 @@
+snow,chicken,arcade,puzzle,route,trail,footprints,offline

@@ -1,0 +1,17 @@
+{
+  "prompt": "gf/delivery/store_art_prompt.py:BRIEF",
+  "renderer": "gf.delivery.campaign_v2.poster",
+  "device_angle": 0,
+  "device_count": 1,
+  "background": "/Users/belzephyrus/Documents/gambling_factory/.artifacts/powderyard-factory-art/plate.png",
+  "creative_background": "/Users/belzephyrus/Documents/gambling_factory/.artifacts/powderyard-factory-art/wide.png",
+  "captions": {
+    "alpine-outpost": "踏上雪地旅程",
+    "daily-crossing": "辨認安全冰面",
+    "lantern-gate": "點燈開閘",
+    "trail-atlas": "探索十八條小徑",
+    "far-shore": "抵達對岸",
+    "crossing-records": "回顧橫渡紀錄",
+    "field-awards": "收集挑戰徽章"
+  }
+}

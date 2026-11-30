@@ -1,0 +1,17 @@
+{
+  "prompt": "gf/delivery/store_art_prompt.py:BRIEF",
+  "renderer": "gf.delivery.campaign_v2.poster",
+  "device_angle": 0,
+  "device_count": 1,
+  "background": "/Users/belzephyrus/Documents/gambling_factory/.artifacts/powderyard-factory-art/plate.png",
+  "creative_background": "/Users/belzephyrus/Documents/gambling_factory/.artifacts/powderyard-factory-art/wide.png",
+  "captions": {
+    "alpine-outpost": "ابدأ رحلة العبور",
+    "daily-crossing": "اختر الجليد الآمن",
+    "lantern-gate": "افتح بوابة المسار",
+    "trail-atlas": "اكتشف ١٨ مسارًا",
+    "far-shore": "اعبر إلى الضفة",
+    "crossing-records": "تتبّع نتائج العبور",
+    "field-awards": "اجمع شارات التحدي"
+  }
+}

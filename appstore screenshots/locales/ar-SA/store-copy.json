@@ -1,0 +1,65 @@
+{
+  "alpine-outpost": {
+    "headline": "ابدأ رحلة العبور",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "daily-crossing": {
+    "headline": "اختر الجليد الآمن",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "lantern-gate": {
+    "headline": "افتح بوابة المسار",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "trail-atlas": {
+    "headline": "اكتشف ١٨ مسارًا",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "far-shore": {
+    "headline": "اعبر إلى الضفة",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "crossing-records": {
+    "headline": "تتبّع نتائج العبور",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "field-awards": {
+    "headline": "اجمع شارات التحدي",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  }
+}

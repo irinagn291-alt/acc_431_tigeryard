@@ -1,0 +1,65 @@
+{
+  "alpine-outpost": {
+    "headline": "踏上雪地旅程",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "daily-crossing": {
+    "headline": "辨認安全冰面",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "lantern-gate": {
+    "headline": "點燈開閘",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "trail-atlas": {
+    "headline": "探索十八條小徑",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "far-shore": {
+    "headline": "抵達對岸",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "crossing-records": {
+    "headline": "回顧橫渡紀錄",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  },
+  "field-awards": {
+    "headline": "收集挑戰徽章",
+    "subtitle": "",
+    "accent": [
+      255,
+      174,
+      99
+    ]
+  }
+}
