@@ -1,12 +1,3 @@
-Version 1.0 is the first release of TigerYard. Tap to hop across a winter field.
-
-• Hop onto bright, untouched snow. Each clean landing adds depth.
-• Snow cells are labelled ‘Fresh’, ‘Packed’ and ‘Ridge’. A run ends on packed snow or a ridge. Tap ‘Start again’ to begin another run.
-• See ‘Depth’, ‘Best’ and the current phase, shown as ‘Clear’, ‘Perched’, ‘In the air’ or ‘Stopped’.
-• In ‘Records’, see ‘Best depth’, ‘Recent runs’ and ‘Clean landings’.
-• ‘Crossings’ lists each saved run, its date, depth and how it ended.
-• ‘Milestones’ are set at 4, 8, 12 and 16, with ‘Next mark’, ‘Already reached’ and ‘Still ahead’.
-• Adjust ‘Creak’ and ‘Haptics’, and set ‘Snow density’ to ‘Light’, ‘Steady’ or ‘Heavy’.
-• Use ‘Contact support’ or ‘Delete saved runs’.
-
-Your runs, best depth and settings are saved on this device.
+Version 1.1 keeps TigerYard polished and reliable.
+• Stability and performance improvements
+• Small refinements throughout the app

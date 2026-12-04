@@ -9,7 +9,9 @@ struct PowderyardApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LaunchContent {
+                ContentView()
+            }
         }
     }
 }

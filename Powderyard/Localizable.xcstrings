@@ -1,3962 +1,4021 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Next": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Next"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
           }
+        }
+      }
+    },
+    "%@ / %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ / %2$@"
+          }
+        }
+      }
+    },
+    "%@ of %@ so far" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ من %2$@ حتى الآن"
+          }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "التالي"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ of %@ so far"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "下一步"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前 %1$@，目標 %2$@"
+          }
+        }
+      }
+    },
+    "%@/%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@/%2$@"
           }
         }
       }
     },
-    "Continue": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Continue"
+    "A quiet hop across a winter field. You move forward, and the snow you leave packs behind you." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اقفز عبر الحقل الشتوي. يتماسك الثلج الذي تتركه خلفك مع كل خطوة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "متابعة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A quiet hop across a winter field. You move forward, and the snow you leave packs behind you."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "繼續"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "穿越冬日雪原。你每往前一跳，身後的雪就會壓實。"
           }
         }
       }
     },
-    "One tap on fresh snow": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "One tap on fresh snow"
+    "Across the lake" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبرت البحيرة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "قفزة فوق الثلج الطازج"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Across the lake"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "輕點躍上新雪"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "成功渡湖"
           }
         }
       }
     },
-    "A quiet hop across a winter field. You move forward, and the snow you leave packs behind you.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A quiet hop across a winter field. You move forward, and the snow you leave packs behind you."
+    "Ahead" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أمامك"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اقفز عبر الحقل الشتوي. يتماسك الثلج الذي تتركه خلفك مع كل خطوة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ahead"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "穿越冬日雪原。你每往前一跳，身後的雪就會壓實。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "待達成"
           }
         }
       }
     },
-    "Hop while it is bright": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hop while it is bright"
+    "Already reached" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الوصول إليها"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اقفز عندما تضيء الخانة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already reached"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "趁積雪發亮時跳躍"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已經達成"
           }
         }
       }
     },
-    "The bright cell is the only one that holds. Tap once and the landing does the rest.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The bright cell is the only one that holds. Tap once and the landing does the rest."
+    "Awards" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأوسمة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اختر الثلج المضيء ليحملك. اضغط مرة واحدة واترك الدجاجة تهبط."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Awards"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "只有亮起的雪格能承重。輕點一次，小雞就會落地。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "徽章"
+          }
+        }
+      }
+    },
+    "Awards earned: %@ / %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Awards earned: %1$@ / %2$@"
           }
         }
       }
     },
-    "Keep the chain going": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keep the chain going"
+    "Awards earned: %lld / %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأوسمة المكتسبة: %lld / %lld"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "واصل سلسلة القفزات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Awards earned: %lld / %lld"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "接連跳向新雪"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已獲得徽章：%lld / %lld"
           }
         }
       }
     },
-    "Each clean landing adds depth. Packed snow or a ridge ends the run.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Each clean landing adds depth. Packed snow or a ridge ends the run."
+    "Beacon pass" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ممر المنارة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "كل هبوط آمن يزيد المسافة. وتنتهي الجولة إذا هبطت على ثلج متماسك أو حافة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beacon pass"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每次安全落地都會增加距離。落在壓實的雪地或雪脊上就會結束這一趟。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "烽火隘口"
           }
         }
       }
     },
-    "Feather trails": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Feather trails"
+    "Best %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أفضل نتيجة %@"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مسارات الريش"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best %@"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "羽毛小徑"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最佳 %@"
           }
         }
       }
     },
-    "Trails": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Trails"
+    "Best %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أفضل نتيجة %lld"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المسارات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best %lld"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "小徑"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最佳 %lld"
           }
         }
       }
     },
-    "Trail": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Trail"
+    "Best depth" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أبعد مسافة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المسار"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best depth"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "路線"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最遠距離"
           }
         }
       }
+    },
+    "Best today: %@ hops" : {
+
     },
-    "First tracks": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "First tracks"
+    "Best today: %lld hops" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أفضل نتيجة اليوم: %lld قفزات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الخطوات الأولى"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best today: %lld hops"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "初雪足跡"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今日最佳：%lld 跳"
           }
         }
       }
     },
-    "Birch hollow": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Birch hollow"
+    "Birch hollow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وادي البتولا"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "وادي البتولا"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birch hollow"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "白樺谷"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白樺谷"
           }
         }
       }
     },
-    "Fox bend": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fox bend"
+    "Bright snow is ready. Tap Hop." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الثلج المضيء جاهز. اضغط للقفز."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "منعطف الثعلب"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bright snow is ready. Tap Hop."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "狐狸彎"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新雪已亮起，點一下跳躍。"
           }
         }
       }
     },
-    "Glacier pass": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Glacier pass"
+    "Cancel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إلغاء"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ممر النهر الجليدي"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "冰川隘口"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消"
           }
         }
       }
     },
-    "Silver ridge": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Silver ridge"
+    "Cartographer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رسّام الخرائط"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الحافة الفضية"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cartographer"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "銀色山脊"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "製圖師"
           }
         }
       }
     },
-    "Northern lights": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Northern lights"
+    "Chicken" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دجاجة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الشفق القطبي"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chicken"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "北極光"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "小雞"
           }
         }
       }
     },
-    "Collect every feather, then reach the nest. Move one square at a time. Old footprints cannot hold you twice.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collect every feather, then reach the nest. Move one square at a time. Old footprints cannot hold you twice."
+    "Clean landing. Tap Hop when the next bright snow is close." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هبوط آمن. اقفز عندما يقترب الثلج المضيء التالي."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اجمع الريش كله ثم صِل إلى العش. تحرك خانة واحدة كل مرة، ولا تعد إلى أثر سبق أن مشيت عليه."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean landing. Tap Hop when the next bright snow is close."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "收集所有羽毛再回到巢裡。每次移動一格，走過的足跡不能再踩。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安全落地。等下個亮起的雪格靠近再跳。"
           }
         }
       }
     },
-    "Moves %lld · Par %lld": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Moves %lld · Par %lld"
+    "Clean landings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الهبوط الآمن"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الحركات %1$lld · الهدف %2$lld"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean landings"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "步數 %1$lld · 標準 %2$lld"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安全落地"
           }
         }
       }
     },
-    "Perfect trail": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Perfect trail"
+    "Clean landings %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الهبوط الآمن %@"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مسار مثالي"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean landings %@"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完美路線"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安全落地 %@"
           }
         }
       }
     },
-    "Trail complete": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Trail complete"
+    "Clear" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فارغ"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اكتمل المسار"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "路線完成"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空地"
           }
         }
       }
     },
-    "Next trail": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Next trail"
+    "Close" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إغلاق"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المسار التالي"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "下一條路線"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "關閉"
           }
         }
       }
     },
-    "No fresh steps left. Undo a move to find another route.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No fresh steps left. Undo a move to find another route."
+    "Collect every feather and reach your first nest." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اجمع كل الريشات وصِل إلى عشّك الأول."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لا توجد خطوة آمنة. تراجع خطوة وابحث عن طريق آخر."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collect every feather and reach your first nest."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "前方已無新雪，退一步試試其他路。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "收集所有羽毛並首次抵達鳥巢。"
           }
         }
       }
     },
-    "Undo": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Undo"
+    "Collect every feather, then reach the nest. Move one square at a time. Old footprints cannot hold you twice." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اجمع الريش كله ثم صِل إلى العش. تحرك خانة واحدة كل مرة، ولا تعد إلى أثر سبق أن مشيت عليه."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تراجع"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collect every feather, then reach the nest. Move one square at a time. Old footprints cannot hold you twice."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "上一步"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "收集所有羽毛再回到巢裡。每次移動一格，走過的足跡不能再踩。"
           }
         }
       }
     },
-    "Restart": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Restart"
+    "Columns crossed on the deepest run." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عدد الأعمدة التي اجتزتها في أطول جولة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ابدأ من جديد"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Columns crossed on the deepest run."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "重新開始"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最長挑戰中跨過的格數。"
           }
         }
       }
     },
-    "Best %lld": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Best %lld"
+    "Complete every route in the atlas." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أتمّ جميع المسارات في الأطلس."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أفضل نتيجة %lld"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Complete every route in the atlas."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "最佳 %lld"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完成圖集中的所有路線。"
           }
         }
       }
     },
-    "Best %@": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Best %@"
+    "Contact support" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تواصل مع الدعم"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أفضل نتيجة %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contact support"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "最佳 %@"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聯絡支援"
           }
         }
       }
     },
-    "Depth %@": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Depth %@"
+    "Continue" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متابعة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المسافة %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "距離 %@"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "繼續"
           }
         }
       }
     },
-    "Done": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Done"
+    "Continue crossing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متابعة العبور"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تم"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue crossing"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完成"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "繼續橫渡"
           }
         }
       }
     },
-    "Chicken": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chicken"
+    "Controls" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التحكم"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "دجاجة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controls"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "小雞"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "控制"
           }
         }
       }
     },
-    "Footprints": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Footprints"
+    "Cracked ice" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جليد متشقق"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "آثار"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cracked ice"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "足跡"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "裂冰"
           }
         }
       }
     },
-    "Ridge": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ridge"
+    "Creak" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "صوت الثلج"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حافة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creak"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "雪脊"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "踩雪聲"
           }
         }
       }
     },
-    "Nest": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nest"
+    "Crossings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الجولات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عش"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crossings"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "鳥巢"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "穿越紀錄"
           }
         }
       }
     },
-    "Feather": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Feather"
+    "Crosswind" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رياح جانبية"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ريشة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crosswind"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "羽毛"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "側風谷"
           }
         }
       }
     },
-    "Snow": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Snow"
+    "Daily crossing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبور اليومي"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ثلج"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daily crossing"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "雪地"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每日渡湖"
           }
         }
       }
     },
-    "Row %lld, column %lld, %@": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Row %lld, column %lld, %@"
+    "DAILY CROSSING" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبور اليومي"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الصف %1$lld، العمود %2$lld، %3$@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DAILY CROSSING"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "第 %1$lld 列，第 %2$lld 欄，%3$@"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每日渡湖"
           }
         }
       }
     },
-    "Fresh": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fresh"
+    "Delete every saved run?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف جميع الجولات؟"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "طازج"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete every saved run?"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新雪"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪除所有挑戰紀錄？"
           }
         }
       }
     },
-    "Packed": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Packed"
+    "Delete saved runs" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف الجولات المحفوظة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "متماسك"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete saved runs"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "積雪"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪除已儲存的挑戰"
           }
         }
       }
     },
-    "Depth": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Depth"
+    "Depth" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المسافة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المسافة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Depth"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "距離"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "距離"
           }
         }
       }
     },
-    "Controls": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Controls"
+    "Depth %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المسافة %@"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "التحكم"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Depth %@"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "控制"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "距離 %@"
           }
         }
       }
     },
-    "Records": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Records"
+    "Done" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "السجلات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "紀錄"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完成"
           }
         }
       }
     },
-    "Start a run": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Start a run"
+    "Downwind" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مع الريح"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ابدأ جولة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downwind"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開始挑戰"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "順風坡"
           }
         }
       }
     },
-    "Start again": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Start again"
+    "Each clean landing adds depth. Packed snow or a ridge ends the run." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كل هبوط آمن يزيد المسافة. وتنتهي الجولة إذا هبطت على ثلج متماسك أو حافة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ابدأ من جديد"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each clean landing adds depth. Packed snow or a ridge ends the run."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "重新開始"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每次安全落地都會增加距離。落在壓實的雪地或雪脊上就會結束這一趟。"
           }
         }
       }
     },
-    "In the air": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In the air"
+    "Earned" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مكتسب"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "في الهواء"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earned"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "躍起"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已獲得"
           }
         }
       }
     },
-    "Hop": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hop"
+    "Ended on a ridge" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انتهت على حافة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اقفز"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ended on a ridge"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "跳"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在雪脊上結束"
           }
         }
       }
     },
-    "Wait": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wait"
+    "Ended on packed snow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انتهت على ثلج متماسك"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "انتظر"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ended on packed snow"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "等待"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在壓實的雪地上結束"
           }
         }
       }
     },
-    "Perched": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Perched"
+    "Explore 18 trails" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استكشف 18 مسارًا"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "جاهزة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explore 18 trails"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "站定"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "探索 18 條路線"
           }
         }
       }
     },
-    "Stopped": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stopped"
+    "Far shore" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الضفة البعيدة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "توقفت"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Far shore"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已停止"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "彼岸"
           }
         }
       }
     },
-    "Clear": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clear"
+    "Feather" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ريشة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "فارغ"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feather"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "空地"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "羽毛"
           }
         }
       }
     },
-    "Bright snow is ready. Tap Hop.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bright snow is ready. Tap Hop."
+    "Feather trails" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسارات الريش"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الثلج المضيء جاهز. اضغط للقفز."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feather trails"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新雪已亮起，點一下跳躍。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "羽毛小徑"
           }
         }
       }
     },
-    "The snow is clear. Start a run.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The snow is clear. Start a run."
+    "Find the feather trail" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اكتشف مسار الريش"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الطريق خالٍ. ابدأ جولة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Find the feather trail"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "雪地已就緒，開始挑戰吧。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尋找羽毛小徑"
           }
         }
       }
     },
-    "In the air. The bright snow is the landing.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In the air. The bright snow is the landing."
+    "Finish a crossing without breaking the ice." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أتمّ عبورًا دون كسر الجليد."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أنت في الهواء. الثلج المضيء مكان الهبوط."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish a crossing without breaking the ice."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "躍起中，亮起的雪地就是落點。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "順利渡湖，避開裂冰。"
           }
         }
       }
     },
-    "Still in the air. That extra tap does nothing.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Still in the air. That extra tap does nothing."
+    "Finish a daily crossing in the fewest possible hops." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أتمّ العبور اليومي بأقل عدد ممكن من القفزات."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "انتظر الهبوط قبل القفزة التالية."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish a daily crossing in the fewest possible hops."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "仍在空中，請等落地後再跳。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用最少跳數完成每日渡湖。"
           }
         }
       }
     },
-    "Too soon. Wait until the bright snow is close.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Too soon. Wait until the bright snow is close."
+    "Finish all four combined high-country routes." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أتمّ مسارات المرتفعات الأربعة التي تجمع الرياح والبوابات."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مبكرًا جدًا. انتظر اقتراب الثلج المضيء."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish all four combined high-country routes."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "太早了，等亮起的雪格靠近。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完成四條結合風向與提燈的高山路線。"
           }
         }
       }
     },
-    "Nothing is on the snow yet. Start a run.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nothing is on the snow yet. Start a run."
+    "Finish all four lantern gate routes." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أتمّ مسارات بوابات الفانوس الأربعة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الحقل فارغ. ابدأ جولة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish all four lantern gate routes."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "雪地上還沒有足跡，開始挑戰吧。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完成四條提燈關口路線。"
           }
         }
       }
     },
-    "That snow did not hold. Depth stays where it was.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "That snow did not hold. Depth stays where it was."
+    "Finish all four wind passes." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أتمّ مسارات الرياح الأربعة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "انهار الثلج. بقيت المسافة كما هي."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish all four wind passes."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "雪撐不住了，距離停在這裡。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完成四條風口山徑。"
           }
         }
       }
     },
-    "Clean landing. Tap Hop when the next bright snow is close.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clean landing. Tap Hop when the next bright snow is close."
+    "Finish daily crossings on three different dates." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أتمّ العبور اليومي في ثلاثة أيام مختلفة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "هبوط آمن. اقفز عندما يقترب الثلج المضيء التالي."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish daily crossings on three different dates."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "安全落地。等下個亮起的雪格靠近再跳。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在三個不同日期完成每日渡湖。"
           }
         }
       }
     },
-    "That landing did not count.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "That landing did not count."
+    "Finish one crossing with three double jumps." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أتمّ عبورًا واحدًا بثلاث قفزات مزدوجة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لم يُحتسب هذا الهبوط."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish one crossing with three double jumps."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "這次落地未計入距離。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在一次成功渡湖中完成三次跨排跳躍。"
           }
         }
       }
     },
-    "The run is ready.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The run is ready."
+    "First light" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أول ضوء"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الجولة جاهزة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "First light"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "挑戰已就緒。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "初光"
           }
         }
       }
     },
-    "Saved runs are gone. Start a run when you want fresh snow.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saved runs are gone. Start a run when you want fresh snow."
+    "First tracks" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الخطوات الأولى"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حُذفت الجولات المحفوظة. يمكنك بدء جولة جديدة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "First tracks"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已清除過往紀錄，可開始新的挑戰。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "初雪足跡"
           }
         }
       }
     },
-    "Crossings": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Crossings"
+    "Footprints" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "آثار"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الجولات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Footprints"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "穿越紀錄"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "足跡"
           }
         }
       }
     },
-    "Milestones": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Milestones"
+    "For a puzzle, open Trails. Collect every feather and reach the nest without stepping on old tracks." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح المسارات لتجربة الألغاز. اجمع كل ريشة ثم صِل إلى العش من دون أن تطأ آثارك السابقة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المحطات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For a puzzle, open Trails. Collect every feather and reach the nest without stepping on old tracks."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "里程碑"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "想解謎時打開小徑。收集全部羽毛，避開走過的足跡，抵達鳥巢。"
           }
         }
       }
     },
-    "See crossings": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "See crossings"
+    "Fox bend" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "منعطف الثعلب"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عرض الجولات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fox bend"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "查看穿越紀錄"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "狐狸彎"
           }
         }
       }
     },
-    "See milestones": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "See milestones"
+    "Fresh" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "طازج"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عرض المحطات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fresh"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "查看里程碑"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新雪"
           }
         }
       }
     },
-    "Best depth": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Best depth"
+    "Fresh snow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ثلج جديد"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أبعد مسافة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fresh snow"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "最遠距離"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新雪"
           }
         }
       }
     },
-    "Recent runs": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recent runs"
+    "Fresh snow is waiting" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الثلج الطازج بانتظارك"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أحدث الجولات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fresh snow is waiting"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "最近的挑戰"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新雪等著你"
           }
         }
       }
     },
-    "Columns crossed on the deepest run.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Columns crossed on the deepest run."
+    "Fresh tracks" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "آثار جديدة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عدد الأعمدة التي اجتزتها في أطول جولة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fresh tracks"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "最長挑戰中跨過的格數。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "踏出新足跡"
           }
         }
       }
     },
-    "Clean landings": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clean landings"
+    "Gale traverse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عبور العاصفة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الهبوط الآمن"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gale traverse"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "安全落地"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "疾風橫徑"
           }
         }
       }
     },
-    "Share of hops that found untouched snow.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Share of hops that found untouched snow."
+    "Gate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بوابة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "نسبة القفزات التي هبطت على ثلج طازج."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gate"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "落在新雪上的跳躍比例。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "關口"
           }
         }
       }
     },
-    "Saved runs": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saved runs"
+    "Glacier pass" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ممر النهر الجليدي"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الجولات المحفوظة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glacier pass"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已儲存的挑戰"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "冰川隘口"
           }
         }
       }
     },
-    "Ended on a ridge": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ended on a ridge"
+    "Guide the snow hen across the lake in as few hops as possible. A new crossing opens every day." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ساعد دجاجة الثلج على عبور البحيرة بأقل عدد من القفزات. يتغير المسار كل يوم."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "انتهت على حافة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guide the snow hen across the lake in as few hops as possible. A new crossing opens every day."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在雪脊上結束"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用最少的跳躍次數帶雪雞渡過冰湖。每天都有新路線。"
           }
         }
       }
     },
-    "Ended on packed snow": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ended on packed snow"
+    "Haptics" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاهتزاز"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "انتهت على ثلج متماسك"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haptics"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在壓實的雪地上結束"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "觸覺回饋"
           }
         }
       }
     },
-    "Still open": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Still open"
+    "Heavy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كثيفة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مستمرة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heavy"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "進行中"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "密集"
           }
         }
       }
     },
-    "Hop only while the snow is bright and untouched. Packed snow ends the run. A second tap in the air does nothing.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hop only while the snow is bright and untouched. Packed snow ends the run. A second tap in the air does nothing."
+    "High country" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المرتفعات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اقفز إلى الثلج المضيء غير الموطوء. الثلج المتماسك ينهي الجولة. انتظر الهبوط قبل القفزة التالية."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "High country"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "只跳向發亮的新雪。壓實的雪地會結束挑戰。落地後再跳下一步。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高山地帶"
           }
         }
       }
     },
-    "Next mark": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Next mark"
+    "Homeward" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العودة إلى العش"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المحطة التالية"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homeward"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "下一個目標"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "歸巢"
           }
         }
       }
     },
-    "Reached": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reached"
+    "Hop" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اقفز"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تم الوصول"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hop"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已達成"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跳"
           }
         }
       }
     },
-    "Ahead": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ahead"
+    "Hop only while the snow is bright and untouched. Packed snow ends the run. A second tap in the air does nothing." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اقفز إلى الثلج المضيء غير الموطوء. الثلج المتماسك ينهي الجولة. انتظر الهبوط قبل القفزة التالية."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أمامك"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hop only while the snow is bright and untouched. Packed snow ends the run. A second tap in the air does nothing."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "待達成"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "只跳向發亮的新雪。壓實的雪地會結束挑戰。落地後再跳下一步。"
           }
         }
       }
     },
-    "Already reached": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Already reached"
+    "Hop while it is bright" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اقفز عندما تضيء الخانة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تم الوصول إليها"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hop while it is bright"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已經達成"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "趁積雪發亮時跳躍"
           }
         }
       }
     },
-    "Still ahead": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Still ahead"
+    "In the air" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "في الهواء"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لم تُجتز بعد"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In the air"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "尚待達成"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "躍起"
           }
         }
       }
     },
-    "Fresh snow is waiting": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fresh snow is waiting"
+    "In the air. The bright snow is the landing." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أنت في الهواء. الثلج المضيء مكان الهبوط."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الثلج الطازج بانتظارك"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In the air. The bright snow is the landing."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新雪等著你"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "躍起中，亮起的雪地就是落點。"
           }
         }
       }
     },
-    "Start a run and hop the bright snow before it packs.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Start a run and hop the bright snow before it packs."
+    "Keep the chain going" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "واصل سلسلة القفزات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ابدأ جولة واقفز إلى الثلج المضيء قبل أن يتماسك."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the chain going"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開始挑戰，在雪壓實之前跳上亮起的格子。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接連跳向新雪"
           }
         }
       }
     },
-    "Creak": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Creak"
+    "Lamp hollow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وادي المصابيح"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "صوت الثلج"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lamp hollow"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "踩雪聲"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "燈火谷地"
           }
         }
       }
     },
-    "Haptics": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Haptics"
+    "Lamplighter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حامل الفانوس"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الاهتزاز"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lamplighter"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "觸覺回饋"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "點燈人"
           }
         }
       }
     },
-    "Snow density": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Snow density"
+    "Lantern" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فانوس"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "كثافة الثلج"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lantern"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "雪花密度"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提燈"
           }
         }
       }
     },
-    "Light": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Light"
+    "Lantern gates" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بوابات الفانوس"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "خفيفة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lantern gates"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "稀疏"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提燈關口"
           }
         }
       }
     },
-    "Steady": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Steady"
+    "Lantern lit. The gate is open." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أُضيء الفانوس. البوابة مفتوحة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "متوسطة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lantern lit. The gate is open."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "適中"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提燈已點亮，關口已開啟。"
           }
         }
       }
     },
-    "Heavy": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Heavy"
+    "Last beacon" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المنارة الأخيرة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "كثيفة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last beacon"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "密集"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最後的烽火"
           }
         }
       }
     },
-    "Support": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Support"
+    "Light" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خفيفة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الدعم"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "支援"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "稀疏"
           }
         }
       }
     },
-    "Contact support": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Contact support"
+    "Light footprint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أثر خفيف"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تواصل مع الدعم"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light footprint"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "聯絡支援"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "踏雪無痕"
           }
         }
       }
     },
-    "Opens the support page in your browser.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Opens the support page in your browser."
+    "Loading the snow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ تجهيز الثلج"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يفتح صفحة الدعم في متصفحك."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading the snow"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在瀏覽器開啟支援頁面。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在載入雪地"
           }
         }
       }
     },
-    "Delete saved runs": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete saved runs"
+    "Long stride" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قفزة واسعة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حذف الجولات المحفوظة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Long stride"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "刪除已儲存的挑戰"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大步躍進"
           }
         }
       }
     },
-    "Delete every saved run?": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete every saved run?"
+    "Main menu" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "القائمة الرئيسية"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حذف جميع الجولات؟"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Main menu"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "刪除所有挑戰紀錄？"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主選單"
           }
         }
       }
     },
-    "Cancel": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancel"
+    "Match par on six different trails." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حقّق العدد الأمثل من الخطوات في ستة مسارات مختلفة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "إلغاء"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Match par on six different trails."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "取消"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在六條不同路線達到標準步數。"
           }
         }
       }
     },
-    "The depth history leaves this device.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The depth history leaves this device."
+    "Milestones" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المحطات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "سيُحذف سجل المسافات من هذا الجهاز."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Milestones"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "將從本裝置清除距離紀錄。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "里程碑"
           }
         }
       }
     },
-    "Close": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Close"
+    "Moves %@ · Par %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Moves %1$@ · Par %2$@"
           }
+        }
+      }
+    },
+    "Moves %lld · Par %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحركات %1$lld · الهدف %2$lld"
+          }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "إغلاق"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moves %lld · Par %lld"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "關閉"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "步數 %1$lld · 標準 %2$lld"
           }
         }
       }
     },
-    "Try again": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Try again"
+    "Nest" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عش"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حاول مجددًا"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nest"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再試一次"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "鳥巢"
           }
         }
       }
     },
-    "Recovered the last saved yard.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recovered the last saved yard."
+    "Next" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التالي"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تمت استعادة آخر حقل محفوظ."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已還原上次儲存的雪地。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一步"
           }
         }
       }
     },
-    "The yard file was unreadable. Started a fresh ledger.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The yard file was unreadable. Started a fresh ledger."
+    "Next mark" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المحطة التالية"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تعذّرت قراءة الحقل. بدأ سجل جديد."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next mark"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無法讀取雪地檔案，已建立新紀錄。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一個目標"
           }
         }
       }
     },
-    "The old yard file could not be removed.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The old yard file could not be removed."
+    "Next trail" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المسار التالي"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تعذر حذف الملف القديم."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next trail"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無法移除舊雪地檔案。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一條路線"
           }
         }
       }
     },
-    "The yard could not be saved. This run is still here.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The yard could not be saved. This run is still here."
+    "Night traverse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبور الليلي"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تعذر الحفظ. الجولة الحالية ما زالت متاحة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Night traverse"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無法儲存雪地，這一趟仍在畫面上。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "夜行橫徑"
           }
         }
       }
     },
-    "Loading the snow": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Loading the snow"
+    "Night watch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحراسة الليلية"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "جارٍ تجهيز الثلج"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Night watch"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "正在載入雪地"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "守夜"
           }
         }
       }
     },
-    "%@ of %@ so far": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ of %@ so far"
+    "No finished crossings yet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم تكتمل أي محاولة عبور بعد"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ من %2$@ حتى الآن"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No finished crossings yet"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "目前 %1$@，目標 %2$@"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "還沒有渡湖紀錄"
           }
         }
       }
     },
-    "Clean landings %@": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clean landings %@"
+    "No fresh steps left. Undo a move to find another route." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد خطوة آمنة. تراجع خطوة وابحث عن طريق آخر."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الهبوط الآمن %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fresh steps left. Undo a move to find another route."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "安全落地 %@"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前方已無新雪，退一步試試其他路。"
           }
         }
       }
     },
-    "unknown": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "unknown"
+    "Northern lights" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشفق القطبي"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "—"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Northern lights"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "—"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "北極光"
           }
         }
       }
     },
-    "Find the feather trail": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Find the feather trail"
+    "Nothing is on the snow yet. Start a run." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحقل فارغ. ابدأ جولة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اكتشف مسار الريش"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing is on the snow yet. Start a run."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "尋找羽毛小徑"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雪地上還沒有足跡，開始挑戰吧。"
           }
         }
       }
     },
-    "For a puzzle, open Trails. Collect every feather and reach the nest without stepping on old tracks.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "For a puzzle, open Trails. Collect every feather and reach the nest without stepping on old tracks."
+    "On a wind tile, your next step must follow its arrow." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عندما تقف على بلاطة رياح، اتبع سهمها في خطوتك التالية."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "افتح المسارات لتجربة الألغاز. اجمع كل ريشة ثم صِل إلى العش من دون أن تطأ آثارك السابقة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On a wind tile, your next step must follow its arrow."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "想解謎時打開小徑。收集全部羽毛，避開走過的足跡，抵達鳥巢。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "踏上風向格後，下一步必須順著箭頭走。"
           }
         }
       }
     },
-    "Privacy policy": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "سياسة الخصوصية"
+    "One tap on fresh snow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قفزة فوق الثلج الطازج"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Privacy policy"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One tap on fresh snow"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "隱私權政策"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "輕點躍上新雪"
           }
         }
       }
     },
-    "DAILY CROSSING": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DAILY CROSSING"
+    "Opens the support page in your browser." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يفتح صفحة الدعم في متصفحك."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "العبور اليومي"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens the support page in your browser."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每日渡湖"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在瀏覽器開啟支援頁面。"
           }
         }
       }
     },
-    "Tap fresh snow in the next row, or jump two rows straight ahead.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap fresh snow in the next row, or jump two rows straight ahead."
+    "Packed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متماسك"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المس ثلجًا جديدًا في الصف التالي، أو اقفز صفّين إلى الأمام بخط مستقيم."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Packed"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "輕點下一排的新雪，或向正前方跳兩排。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "積雪"
           }
         }
       }
     },
-    "Guide the snow hen across the lake in as few hops as possible. A new crossing opens every day.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guide the snow hen across the lake in as few hops as possible. A new crossing opens every day."
+    "Par %@" : {
+
+    },
+    "Par %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحد الأمثل %lld"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ساعد دجاجة الثلج على عبور البحيرة بأقل عدد من القفزات. يتغير المسار كل يوم."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Par %lld"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用最少的跳躍次數帶雪雞渡過冰湖。每天都有新路線。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "標準步數 %lld"
           }
         }
       }
     },
-    "Cracked ice": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cracked ice"
+    "Perched" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جاهزة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "جليد متشقق"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perched"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "裂冰"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "站定"
           }
         }
       }
     },
-    "Fresh snow": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fresh snow"
+    "Perfect trail" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسار مثالي"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ثلج جديد"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perfect trail"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新雪"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完美路線"
           }
         }
       }
     },
-    "Across the lake": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Across the lake"
+    "Pick up the lantern to open the gate." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التقط الفانوس لفتح البوابة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عبرت البحيرة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick up the lantern to open the gate."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "成功渡湖"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拿到提燈才能打開關口。"
           }
         }
       }
     },
-    "Fresh tracks": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fresh tracks"
+    "Privacy policy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سياسة الخصوصية"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "آثار جديدة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy policy"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "踏出新足跡"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隱私權政策"
           }
         }
       }
     },
-    "The ice cracked": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The ice cracked"
+    "Reached" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الوصول"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تصدّع الجليد"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reached"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "冰面裂開了"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已達成"
           }
         }
       }
     },
-    "Start crossing": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Start crossing"
+    "Recent runs" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أحدث الجولات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ابدأ العبور"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent runs"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開始渡湖"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近的挑戰"
           }
         }
       }
     },
-    "No finished crossings yet": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No finished crossings yet"
+    "Records" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السجلات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لم تكتمل أي محاولة عبور بعد"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Records"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "還沒有渡湖紀錄"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "紀錄"
           }
         }
       }
     },
-    "Best today: %lld hops": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Best today: %lld hops"
+    "Recovered the last saved yard." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمت استعادة آخر حقل محفوظ."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أفضل نتيجة اليوم: %lld قفزات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recovered the last saved yard."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "今日最佳：%lld 跳"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已還原上次儲存的雪地。"
           }
         }
       }
     },
-    "Snowfields": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Snowfields"
+    "Restart" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابدأ من جديد"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حقول الثلج"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "雪原"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新開始"
           }
         }
       }
     },
-    "Wind passes": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wind passes"
+    "Ridge" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حافة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ممرات الرياح"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ridge"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "風口山徑"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雪脊"
           }
         }
       }
     },
-    "Lantern gates": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lantern gates"
+    "Row %lld, column %lld, %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الصف %1$lld، العمود %2$lld، %3$@"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "بوابات الفانوس"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Row %lld, column %lld, %@"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提燈關口"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第 %1$lld 列，第 %2$lld 欄，%3$@"
           }
         }
       }
     },
-    "High country": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "High country"
+    "Saved runs" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الجولات المحفوظة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المرتفعات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved runs"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "高山地帶"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已儲存的挑戰"
           }
         }
       }
     },
-    "Downwind": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downwind"
+    "Saved runs are gone. Start a run when you want fresh snow." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حُذفت الجولات المحفوظة. يمكنك بدء جولة جديدة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مع الريح"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved runs are gone. Start a run when you want fresh snow."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "順風坡"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已清除過往紀錄，可開始新的挑戰。"
           }
         }
       }
     },
-    "Crosswind": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Crosswind"
+    "Season ticket" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بطاقة الموسم"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رياح جانبية"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Season ticket"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "側風谷"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雪季通行證"
           }
         }
       }
     },
-    "Wind shelf": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wind shelf"
+    "See crossings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض الجولات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حافة الرياح"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See crossings"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "迎風台地"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "查看穿越紀錄"
           }
         }
       }
     },
-    "Gale traverse": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gale traverse"
+    "See milestones" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض المحطات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عبور العاصفة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See milestones"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "疾風橫徑"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "查看里程碑"
           }
         }
       }
     },
-    "First light": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "First light"
+    "Share of hops that found untouched snow." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسبة القفزات التي هبطت على ثلج طازج."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أول ضوء"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share of hops that found untouched snow."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "初光"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "落在新雪上的跳躍比例。"
           }
         }
       }
     },
-    "Lamp hollow": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lamp hollow"
+    "Silver ridge" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحافة الفضية"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "وادي المصابيح"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Silver ridge"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "燈火谷地"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "銀色山脊"
           }
         }
       }
     },
-    "Night watch": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Night watch"
+    "Snow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ثلج"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الحراسة الليلية"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snow"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "守夜"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雪地"
           }
         }
       }
     },
-    "Last beacon": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Last beacon"
+    "Snow density" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كثافة الثلج"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المنارة الأخيرة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snow density"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "最後的烽火"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雪花密度"
           }
         }
       }
     },
-    "Beacon pass": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Beacon pass"
+    "Snowfields" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حقول الثلج"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ممر المنارة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snowfields"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "烽火隘口"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雪原"
           }
         }
       }
     },
-    "Twin gusts": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Twin gusts"
+    "Start a run" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابدأ جولة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "هبّتان"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start a run"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "雙陣風"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始挑戰"
           }
         }
       }
     },
-    "Night traverse": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Night traverse"
+    "Start a run and hop the bright snow before it packs." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابدأ جولة واقفز إلى الثلج المضيء قبل أن يتماسك."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "العبور الليلي"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start a run and hop the bright snow before it packs."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "夜行橫徑"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始挑戰，在雪壓實之前跳上亮起的格子。"
           }
         }
       }
     },
-    "Summit patrol": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Summit patrol"
+    "Start again" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابدأ من جديد"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "دورية القمة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start again"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "巡峰"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新開始"
           }
         }
       }
     },
-    "Trail atlas": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Trail atlas"
+    "Start crossing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابدأ العبور"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أطلس المسارات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start crossing"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "路線圖集"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始渡湖"
           }
         }
       }
     },
-    "On a wind tile, your next step must follow its arrow.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "On a wind tile, your next step must follow its arrow."
+    "Steady" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متوسطة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عندما تقف على بلاطة رياح، اتبع سهمها في خطوتك التالية."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steady"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "踏上風向格後，下一步必須順著箭頭走。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "適中"
           }
         }
       }
     },
-    "Lantern lit. The gate is open.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lantern lit. The gate is open."
+    "Still ahead" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم تُجتز بعد"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أُضيء الفانوس. البوابة مفتوحة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Still ahead"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提燈已點亮，關口已開啟。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尚待達成"
           }
         }
       }
     },
-    "Pick up the lantern to open the gate.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pick up the lantern to open the gate."
+    "Still in the air. That extra tap does nothing." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انتظر الهبوط قبل القفزة التالية."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "التقط الفانوس لفتح البوابة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Still in the air. That extra tap does nothing."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "拿到提燈才能打開關口。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仍在空中，請等落地後再跳。"
           }
         }
       }
     },
-    "Par %lld": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Par %lld"
+    "Still open" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مستمرة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الحد الأمثل %lld"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Still open"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "標準步數 %lld"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "進行中"
           }
         }
       }
     },
-    "Lantern": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lantern"
+    "Stopped" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توقفت"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "فانوس"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stopped"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提燈"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已停止"
           }
         }
       }
     },
-    "Gate": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gate"
+    "Summit guide" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دليل القمة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "بوابة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Summit guide"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "關口"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高山嚮導"
           }
         }
       }
     },
-    "Wind up": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wind up"
+    "Summit patrol" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دورية القمة"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رياح نحو الأعلى"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Summit patrol"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "風向上"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "巡峰"
           }
         }
       }
     },
-    "Wind down": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wind down"
+    "Support" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الدعم"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رياح نحو الأسفل"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Support"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "風向下"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支援"
           }
         }
       }
     },
-    "Wind left": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wind left"
+    "Surveyor" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خبير المسارات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رياح نحو اليسار"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Surveyor"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "風向左"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "測繪員"
           }
         }
       }
     },
-    "Wind right": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wind right"
+    "Tap fresh snow in the next row, or jump two rows straight ahead." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المس ثلجًا جديدًا في الصف التالي، أو اقفز صفّين إلى الأمام بخط مستقيم."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رياح نحو اليمين"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap fresh snow in the next row, or jump two rows straight ahead."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "風向右"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "輕點下一排的新雪，或向正前方跳兩排。"
           }
         }
       }
     },
-    "Awards": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Awards"
+    "That landing did not count." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يُحتسب هذا الهبوط."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الأوسمة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "That landing did not count."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "徽章"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這次落地未計入距離。"
           }
         }
       }
     },
-    "Awards earned: %lld / %lld": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Awards earned: %lld / %lld"
+    "That snow did not hold. Depth stays where it was." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انهار الثلج. بقيت المسافة كما هي."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الأوسمة المكتسبة: %lld / %lld"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "That snow did not hold. Depth stays where it was."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已獲得徽章：%lld / %lld"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雪撐不住了，距離停在這裡。"
           }
         }
       }
     },
-    "Daily crossing": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Daily crossing"
+    "The bright cell is the only one that holds. Tap once and the landing does the rest." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختر الثلج المضيء ليحملك. اضغط مرة واحدة واترك الدجاجة تهبط."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "العبور اليومي"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The bright cell is the only one that holds. Tap once and the landing does the rest."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每日渡湖"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "只有亮起的雪格能承重。輕點一次，小雞就會落地。"
           }
         }
       }
     },
-    "Earned": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Earned"
+    "The depth history leaves this device." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سيُحذف سجل المسافات من هذا الجهاز."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مكتسب"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The depth history leaves this device."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已獲得"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "將從本裝置清除距離紀錄。"
           }
         }
       }
     },
-    "Far shore": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Far shore"
+    "The ice cracked" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تصدّع الجليد"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الضفة البعيدة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The ice cracked"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "彼岸"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "冰面裂開了"
           }
         }
       }
     },
-    "Finish a crossing without breaking the ice.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Finish a crossing without breaking the ice."
+    "The old yard file could not be removed." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذر حذف الملف القديم."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمّ عبورًا دون كسر الجليد."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The old yard file could not be removed."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "順利渡湖，避開裂冰。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法移除舊雪地檔案。"
           }
         }
       }
     },
-    "Long stride": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Long stride"
+    "The run is ready." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الجولة جاهزة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "قفزة واسعة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The run is ready."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "大步躍進"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "挑戰已就緒。"
           }
         }
       }
     },
-    "Finish one crossing with three double jumps.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Finish one crossing with three double jumps."
+    "The snow is clear. Start a run." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الطريق خالٍ. ابدأ جولة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمّ عبورًا واحدًا بثلاث قفزات مزدوجة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The snow is clear. Start a run."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在一次成功渡湖中完成三次跨排跳躍。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雪地已就緒，開始挑戰吧。"
           }
         }
       }
     },
-    "Surveyor": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Surveyor"
+    "The yard could not be saved. This run is still here." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذر الحفظ. الجولة الحالية ما زالت متاحة."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "خبير المسارات"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The yard could not be saved. This run is still here."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "測繪員"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法儲存雪地，這一趟仍在畫面上。"
           }
         }
       }
     },
-    "Finish a daily crossing in the fewest possible hops.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Finish a daily crossing in the fewest possible hops."
+    "The yard file was unreadable. Started a fresh ledger." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّرت قراءة الحقل. بدأ سجل جديد."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمّ العبور اليومي بأقل عدد ممكن من القفزات."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The yard file was unreadable. Started a fresh ledger."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用最少跳數完成每日渡湖。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法讀取雪地檔案，已建立新紀錄。"
           }
         }
       }
+    },
+    "TigerYard" : {
+
     },
-    "Season ticket": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Season ticket"
+    "Too soon. Wait until the bright snow is close." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مبكرًا جدًا. انتظر اقتراب الثلج المضيء."
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "بطاقة الموسم"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too soon. Wait until the bright snow is close."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "雪季通行證"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "太早了，等亮起的雪格靠近。"
           }
         }
       }
     },
-    "Finish daily crossings on three different dates.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Finish daily crossings on three different dates."
+    "Trail" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المسار"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمّ العبور اليومي في ثلاثة أيام مختلفة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trail"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在三個不同日期完成每日渡湖。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "路線"
           }
         }
       }
     },
-    "Homeward": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homeward"
+    "Trail atlas" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أطلس المسارات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "العودة إلى العش"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trail atlas"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "歸巢"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "路線圖集"
           }
         }
       }
     },
-    "Collect every feather and reach your first nest.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collect every feather and reach your first nest."
+    "Trail complete" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اكتمل المسار"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اجمع كل الريشات وصِل إلى عشّك الأول."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trail complete"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "收集所有羽毛並首次抵達鳥巢。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "路線完成"
           }
         }
       }
     },
-    "Wind reader": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wind reader"
+    "Trails" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المسارات"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "قارئ الرياح"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trails"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "識風者"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "小徑"
           }
         }
       }
     },
-    "Finish all four wind passes.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Finish all four wind passes."
+    "Try again" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حاول مجددًا"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمّ مسارات الرياح الأربعة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完成四條風口山徑。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再試一次"
           }
         }
       }
     },
-    "Lamplighter": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lamplighter"
+    "Twin gusts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هبّتان"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حامل الفانوس"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Twin gusts"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "點燈人"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雙陣風"
           }
         }
       }
     },
-    "Finish all four lantern gate routes.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Finish all four lantern gate routes."
+    "Undo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تراجع"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمّ مسارات بوابات الفانوس الأربعة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完成四條提燈關口路線。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上一步"
           }
         }
       }
     },
-    "Summit guide": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Summit guide"
+    "unknown" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "دليل القمة"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unknown"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "高山嚮導"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
           }
         }
       }
     },
-    "Finish all four combined high-country routes.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Finish all four combined high-country routes."
+    "Wait" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انتظر"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمّ مسارات المرتفعات الأربعة التي تجمع الرياح والبوابات."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wait"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完成四條結合風向與提燈的高山路線。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "等待"
           }
         }
       }
     },
-    "Light footprint": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Light footprint"
+    "Wind down" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رياح نحو الأسفل"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أثر خفيف"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind down"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "踏雪無痕"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "風向下"
           }
         }
       }
     },
-    "Match par on six different trails.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Match par on six different trails."
+    "Wind left" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رياح نحو اليسار"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حقّق العدد الأمثل من الخطوات في ستة مسارات مختلفة."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind left"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在六條不同路線達到標準步數。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "風向左"
           }
         }
       }
     },
-    "Cartographer": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cartographer"
+    "Wind passes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ممرات الرياح"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رسّام الخرائط"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind passes"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "製圖師"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "風口山徑"
           }
         }
       }
     },
-    "Complete every route in the atlas.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Complete every route in the atlas."
+    "Wind reader" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قارئ الرياح"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أتمّ جميع المسارات في الأطلس."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind reader"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完成圖集中的所有路線。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "識風者"
           }
         }
       }
     },
-    "Explore 18 trails": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Explore 18 trails"
+    "Wind right" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رياح نحو اليمين"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "استكشف 18 مسارًا"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind right"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "探索 18 條路線"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "風向右"
           }
         }
       }
     },
-    "Main menu": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Main menu"
+    "Wind shelf" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حافة الرياح"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "القائمة الرئيسية"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind shelf"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "主選單"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "迎風台地"
           }
         }
       }
     },
-    "Continue crossing": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Continue crossing"
+    "Wind up" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رياح نحو الأعلى"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "متابعة العبور"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind up"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "繼續橫渡"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "風向上"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

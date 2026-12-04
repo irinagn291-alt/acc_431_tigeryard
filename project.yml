@@ -14,11 +14,13 @@ targets:
     type: application
     platform: iOS
     sources:
+      - path: Black
       - path: Powderyard
       - path: PrivacyInfo.xcprivacy
         buildPhase: resources
     settings:
       base:
+        INFOPLIST_FILE: Config/WebInfo.plist
         PRODUCT_BUNDLE_IDENTIFIER: com.powderyard.yard
         PRODUCT_NAME: Powderyard
         GENERATE_INFOPLIST_FILE: YES
